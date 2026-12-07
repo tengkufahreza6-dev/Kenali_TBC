@@ -1,0 +1,2077 @@
+<!--
+  Kenali TBC: Tuberkulosis — Website Edukasi Kesehatan Masyarakat
+  File: index.html (Struktur semantik HTML5 lengkap, tanpa framework eksternal)
+  Buka langsung file ini di browser modern untuk menjalankan seluruh fitur secara offline.
+-->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kenali TBC: Tuberkulosis — Panduan Edukasi Lengkap</title>
+  <meta
+    name="description"
+    content="Panduan edukasi lengkap tentang penyakit Tuberkulosis (TBC): sejarah penemuan, penyebab, simulasi paru interaktif, gejala, diagnosis, kalkulator jadwal obat 6 bulan, cek risiko, uji pemahaman, glosarium, dan data statistik."
+  />
+  <meta property="og:title" content="Kenali TBC: Tuberkulosis — Panduan Edukasi Lengkap" />
+  <meta
+    property="og:description"
+    content="Pelajari TBC dari sejarah penemuan hingga pengobatan tuntas TOSS TBC, lengkap dengan simulasi paru interaktif, kalkulator jadwal OAT 6 bulan, cek risiko gejala, dan checklist puskesmas."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230077B6'/%3E%3Cpath d='M32 12v18M28 30c-8-1-15 6-17 15-2 8-1 13 4 15 4 2 11 0 14-6 1-3 1-14 1-24zM36 30c8-1 15 6 17 15 2 8 1 13-4 15-4 2-11 0-14-6-1-3-1-14-1-24z' fill='none' stroke='%23FFFFFF' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Progress bar scroll di bagian paling atas halaman -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Skip to main content untuk aksesibilitas keyboard -->
+  <a href="#main-content" class="skip-link">Langsung ke konten utama</a>
+
+  <!-- Navbar Sticky dengan Dropdown Kategori -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Kenali TBC - Kembali ke beranda">
+        <span class="brand-icon" aria-hidden="true">🫁</span>
+        <span class="brand-name">Kenali TBC</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi utama">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#beranda" class="nav-link">Beranda</a>
+          </li>
+
+          <!-- Dropdown Materi TBC -->
+          <li class="nav-item has-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-controls="dropdownMateri"
+            >
+              <span>Materi TBC</span>
+              <span class="nav-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul class="nav-dropdown-menu" id="dropdownMateri">
+              <li><a href="#apa-itu" class="nav-dropdown-link">Apa Itu TBC?</a></li>
+              <li><a href="#sejarah" class="nav-dropdown-link">Sejarah Penemuan</a></li>
+              <li><a href="#penularan" class="nav-dropdown-link">Penyebab &amp; Penularan</a></li>
+              <li><a href="#gejala" class="nav-dropdown-link">Gejala TBC</a></li>
+              <li><a href="#diagnosis" class="nav-dropdown-link">Diagnosis Medis</a></li>
+              <li><a href="#pengobatan" class="nav-dropdown-link">Pengobatan TOSS TBC</a></li>
+              <li><a href="#pencegahan" class="nav-dropdown-link">Cara Pencegahan</a></li>
+            </ul>
+          </li>
+
+          <!-- Dropdown Simulasi & Alat Interaktif -->
+          <li class="nav-item has-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-controls="dropdownInteraktif"
+            >
+              <span>Interaktif</span>
+              <span class="nav-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul class="nav-dropdown-menu" id="dropdownInteraktif">
+              <li><a href="#simulasi-paru" class="nav-dropdown-link">Simulasi Paru TBC</a></li>
+              <li><a href="#kalkulator-oat" class="nav-dropdown-link">Jadwal Obat 6 Bulan</a></li>
+              <li><a href="#cek-risiko" class="nav-dropdown-link">Cek Risiko &amp; Kuis TBC</a></li>
+              <li><a href="#mitos-fakta" class="nav-dropdown-link">Mitos vs Fakta (3D)</a></li>
+              <li><a href="#glosarium" class="nav-dropdown-link">Glosarium Istilah Medis</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="#statistik" class="nav-link">Statistik</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button
+              type="button"
+              class="nav-link nav-dropdown-toggle"
+              aria-expanded="false"
+              aria-controls="dropdownBantuan"
+            >
+              <span>FAQ &amp; Layanan</span>
+              <span class="nav-caret" aria-hidden="true">▾</span>
+            </button>
+            <ul class="nav-dropdown-menu" id="dropdownBantuan">
+              <li><a href="#faq" class="nav-dropdown-link">Pertanyaan Umum (FAQ)</a></li>
+              <li><a href="#layanan" class="nav-dropdown-link">Puskesmas &amp; Checklist</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="progress-trigger-btn"
+          id="progressDrawerBtn"
+          aria-expanded="false"
+          aria-controls="progressDrawer"
+          title="Lihat progres belajar materi TBC"
+        >
+          <span class="progress-ring-mini" aria-hidden="true">✓</span>
+          <span id="headerProgressText">0/8</span>
+        </button>
+
+        <button
+          type="button"
+          class="font-toggle-btn"
+          id="fontSizeToggle"
+          aria-pressed="false"
+          aria-label="Perbesar ukuran teks untuk kenyamanan membaca"
+          title="Ukuran teks Normal / Besar"
+        >
+          A+
+        </button>
+
+        <a href="#cek-risiko" class="btn btn-primary btn-header-cta">Cek Risiko</a>
+
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Ubah mode gelap atau terang"
+          aria-pressed="false"
+          title="Ubah tampilan gelap/terang"
+        >
+          <span class="theme-icon icon-sun" aria-hidden="true">☀️</span>
+          <span class="theme-icon icon-moon" aria-hidden="true">🌙</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          aria-controls="mainNav"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Panel Progres Materi yang Dapat Dibuka-Tutup -->
+    <div class="progress-drawer" id="progressDrawer" hidden aria-label="Ringkasan progres belajar">
+      <div class="container progress-drawer-inner">
+        <div class="progress-drawer-top">
+          <div>
+            <strong>Progres Materi Belajar Anda</strong>
+            <p class="progress-drawer-sub" id="progressSummaryLabel">
+              0 dari 8 modul selesai dipelajari (0%)
+            </p>
+          </div>
+          <div class="progress-drawer-actions">
+            <button type="button" class="btn-text-action" id="resetProgressBtn">Reset Progres</button>
+            <button type="button" class="btn-close-drawer" id="closeProgressDrawer" aria-label="Tutup panel progres">✕</button>
+          </div>
+        </div>
+        <div class="drawer-progress-track" aria-hidden="true">
+          <div class="drawer-progress-fill" id="drawerProgressFill" style="width: 0%;"></div>
+        </div>
+        <ul class="progress-checklist" id="progressChecklist"></ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="beranda" aria-labelledby="hero-title">
+      <div class="hero-bg-layer" id="heroParallaxBg" aria-hidden="true">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-grid-pattern"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-kicker hero-stagger" style="--stagger: 0;">
+            Edukasi Kesehatan Masyarakat · Sumber WHO &amp; Kemenkes RI
+          </p>
+          <h1 id="hero-title" class="hero-title hero-stagger" style="--stagger: 1;">
+            Kenali TBC: Tuberkulosis
+          </h1>
+          <p class="hero-subtitle hero-stagger" style="--stagger: 2;">
+            Panduan lengkap tentang penyakit tuberkulosis — dari sejarah, penyebab,
+            simulasi kondisi paru, gejala, hingga jadwal pengobatan tuntas yang bisa menyembuhkan.
+          </p>
+
+          <div class="hero-cta-group hero-stagger" style="--stagger: 3;">
+            <a href="#apa-itu" class="btn btn-primary ripple-btn">
+              Mulai Belajar
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a href="#simulasi-paru" class="btn btn-outline ripple-btn">
+              Coba Simulasi Paru
+            </a>
+            <a href="#mitos-fakta" class="btn btn-ghost">
+              Cek Fakta TBC
+            </a>
+          </div>
+
+          <div class="hero-meta hero-stagger" style="--stagger: 4;">
+            <span>Bisa Disembuhkan</span>
+            <span aria-hidden="true">·</span>
+            <span>Pengobatan Gratis di Puskesmas</span>
+            <span aria-hidden="true">·</span>
+            <span>TOSS TBC Indonesia</span>
+          </div>
+        </div>
+
+        <div class="hero-visual hero-stagger" style="--stagger: 2;">
+          <div class="lung-illustration-card" role="img" aria-label="Ilustrasi paru-paru sehat yang berdenyut perlahan">
+            <svg
+              class="lung-svg"
+              viewBox="0 0 320 280"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <circle cx="160" cy="145" r="118" class="lung-aura-outer" />
+              <circle cx="160" cy="145" r="88" class="lung-aura-inner" />
+
+              <path
+                d="M160 32V112"
+                stroke="currentColor"
+                stroke-width="14"
+                stroke-linecap="round"
+                class="lung-trachea"
+              />
+              <line x1="152" y1="48" x2="168" y2="48" class="lung-ring" />
+              <line x1="152" y1="62" x2="168" y2="62" class="lung-ring" />
+              <line x1="152" y1="76" x2="168" y2="76" class="lung-ring" />
+              <line x1="152" y1="90" x2="168" y2="90" class="lung-ring" />
+
+              <path
+                d="M144 96C116 92 84 114 70 148C56 182 54 224 72 238C88 250 124 242 140 222C148 212 148 164 148 122C148 108 147 98 144 96Z"
+                class="lung-lobe lung-lobe-left"
+              />
+              <path
+                d="M176 96C204 92 236 114 250 148C264 182 266 224 248 238C232 250 196 242 180 222C172 212 172 164 172 122C172 108 173 98 176 96Z"
+                class="lung-lobe lung-lobe-right"
+              />
+
+              <path
+                d="M160 110C144 122 122 136 102 162M126 138C118 158 112 182 114 202M118 156C100 164 88 178 82 196"
+                class="lung-bronchi"
+              />
+              <path
+                d="M160 110C176 122 198 136 218 162M194 138C202 158 208 182 206 202M202 156C220 164 232 178 238 196"
+                class="lung-bronchi"
+              />
+
+              <circle cx="102" cy="162" r="5" class="lung-oxygen-node" />
+              <circle cx="218" cy="162" r="5" class="lung-oxygen-node" />
+              <circle cx="114" cy="202" r="4" class="lung-oxygen-node" />
+              <circle cx="206" cy="202" r="4" class="lung-oxygen-node" />
+            </svg>
+            <div class="lung-caption">
+              <strong>Paru-Paru Sehat, Napas Lega</strong>
+              <span>Tip: Klik istilah medis bergaris titik untuk melihat arti sederhananya.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. SECTION: APA ITU TBC? -->
+    <section class="section" id="apa-itu" data-module-id="apa-itu" data-module-title="Apa Itu TBC?" aria-labelledby="apa-itu-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Pengenalan Dasar</p>
+          <h2 id="apa-itu-title" class="section-title">Apa Itu TBC (Tuberkulosis)?</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="intro-layout">
+          <article class="intro-prose reveal-fade">
+            <p class="lead-text">
+              <strong>Tuberkulosis (TBC)</strong> adalah penyakit infeksi menular yang disebabkan
+              oleh bakteri
+              <button type="button" class="med-term" data-term="mycobacterium"><em>Mycobacterium tuberculosis</em></button>.
+              Bakteri ini paling sering menyerang
+              <strong>paru-paru</strong> (TBC paru), namun dapat pula menyebar melalui aliran darah
+              dan sistem limfatik untuk menyerang organ tubuh lain
+              (<button type="button" class="med-term" data-term="ekstraparu">TBC ekstraparu</button>),
+              seperti kelenjar getah bening, tulang, sendi, selaput otak, usus, ginjal, hingga kulit.
+            </p>
+            <p>
+              Meskipun tergolong penyakit infeksi serius, masyarakat perlu memahami tiga hal
+              mendasar tentang TBC:
+            </p>
+            <ul class="check-list">
+              <li>
+                <strong>Bukan penyakit keturunan</strong> — TBC tidak diwariskan melalui gen.
+                Anggota keluarga bisa tertular bersama karena tinggal serumah dan menghirup udara
+                yang sama.
+              </li>
+              <li>
+                <strong>Bukan akibat guna-guna atau kutukan</strong> — Penyebabnya jelas secara
+                medis, yaitu bakteri yang dapat dilihat di bawah mikroskop dan dideteksi di
+                laboratorium.
+              </li>
+              <li>
+                <strong>Dapat disembuhkan secara tuntas</strong> — Dengan minum
+                <button type="button" class="med-term" data-term="oat">Obat Anti Tuberkulosis (OAT)</button>
+                secara teratur sesuai anjuran dokter hingga selesai, pasien TBC dapat kembali sehat
+                dan produktif.
+              </li>
+            </ul>
+          </article>
+
+          <aside class="quick-facts-panel reveal-fade" aria-label="Fakta singkat TBC global dan Indonesia">
+            <h3 class="panel-title">📊 Fakta Singkat TBC</h3>
+            <div class="fact-item">
+              <span class="fact-number">~10,8 Juta</span>
+              <p class="fact-desc">
+                Kasus baru TBC di dunia setiap tahunnya (WHO Global TB Report 2023/2024).
+              </p>
+            </div>
+            <div class="fact-item">
+              <span class="fact-number">~1,25–1,3 Juta</span>
+              <p class="fact-desc">
+                Kematian akibat TBC setiap tahun di seluruh dunia, menjadikannya salah satu
+                penyakit infeksi paling mematikan.
+              </p>
+            </div>
+            <div class="fact-item">
+              <span class="fact-number">Top 3 Dunia</span>
+              <p class="fact-desc">
+                Indonesia menempati peringkat ke-2 beban kasus TBC tertinggi di dunia setelah
+                India, dengan estimasi lebih dari 1 juta kasus per tahun.
+              </p>
+            </div>
+            <p class="fact-footnote">
+              Sumber: WHO Global Tuberculosis Report 2023–2024 &amp; Kemenkes RI.
+            </p>
+          </aside>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 1 · Pengenalan Dasar</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="apa-itu" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECTION: SEJARAH PENEMUAN TBC (TIMELINE VERTIKAL INTERAKTIF) -->
+    <section class="section section-alt" id="sejarah" data-module-id="sejarah" data-module-title="Sejarah Penemuan TBC" aria-labelledby="sejarah-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Jejak Medis Dunia</p>
+          <h2 id="sejarah-title" class="section-title">Sejarah Penemuan &amp; Perjuangan Melawan TBC</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Klik setiap tonggak sejarah di bawah ini untuk membaca perjalanan panjang umat manusia
+            dari zaman prasejarah hingga era pengobatan modern.
+          </p>
+        </div>
+
+        <div class="timeline" id="tbTimeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-item reveal-slide-left" data-side="left">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">±9000 Tahun Lalu</span>
+                  <h3 class="timeline-heading">Jejak Prasejarah &amp; Mumi Mesir</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Bukti arkeologis menunjukkan bahwa TBC telah menemani manusia sejak ribuan
+                    tahun lalu. Para ilmuwan menemukan DNA <em>Mycobacterium tuberculosis</em> pada
+                    kerangka ibu dan bayi berusia sekitar 9.000 tahun di Atlit-Yam (pesisir Mediterania)
+                    serta kelainan tulang belakang khas TBC tulang (penyakit Pott) pada mumi Mesir
+                    Kuno dari sekitar 2400 SM.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-right" data-side="right">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">~400 SM</span>
+                  <h3 class="timeline-heading">Hippocrates Menyebutnya &ldquo;Phthisis&rdquo;</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Bapak Kedokteran Yunani Kuno, Hippocrates, mendokumentasikan penyakit ini
+                    secara klinis dan menamainya
+                    <button type="button" class="med-term" data-term="phthisis"><em>phthisis</em></button>
+                    (berarti &ldquo;menyusut&rdquo; atau <em>wasting disease</em>) karena penderitanya
+                    mengalami penurunan berat badan drastis, batuk berkepanjangan, dan demam kronis.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-left" data-side="left">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">Abad ke-17–18</span>
+                  <h3 class="timeline-heading">Epidemi &ldquo;The White Plague&rdquo; di Eropa</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Seiring urbanisasi cepat dan pemukiman padat di Eropa, TBC mewabah luas dan
+                    dijuluki <strong>White Plague</strong> (Wabah Putih) karena kulit penderitanya
+                    tampak sangat pucat akibat anemia dan kelelahan. Diperkirakan hingga seperempat
+                    kematian orang dewasa di kota-kota besar Eropa pada abad ke-18 disebabkan oleh
+                    penyakit ini.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-right" data-side="right">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">1720</span>
+                  <h3 class="timeline-heading">Benjamin Marten &amp; Cikal Bakal Teori Kuman</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Dokter asal Inggris, Benjamin Marten, menerbitkan buku <em>A New Theory of
+                    Consumptions</em>. Ia mengusulkan gagasan revolusioner bahwa TBC disebabkan oleh
+                    &ldquo;makhluk hidup sangat kecil&rdquo; yang berpindah dari penderita ke orang
+                    sehat — lebih dari 150 tahun sebelum teori kuman modern terbukti di laboratorium.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-left is-milestone-highlight" data-side="left">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="true">
+                <div class="timeline-head">
+                  <span class="timeline-year">24 Maret 1882</span>
+                  <h3 class="timeline-heading">Dr. Robert Koch Menemukan Bakteri TBC</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Di Berlin, dokter dan mikrobiolog Jerman <strong>Dr. Robert Koch</strong>
+                    mengumumkan penemuan bakteri penyebab TBC, <em>Mycobacterium tuberculosis</em>.
+                    Penemuan bersejarah ini mengantarkannya meraih Hadiah Nobel Fisiologi atau
+                    Kedokteran tahun 1905. Untuk mengenang momen ini, setiap tanggal
+                    <strong>24 Maret</strong> diperingati sebagai <strong>Hari TBC Sedunia</strong>.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-right" data-side="right">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">1895</span>
+                  <h3 class="timeline-heading">Wilhelm Röntgen Menemukan Sinar-X</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Fisikawan Wilhelm Conrad Röntgen menemukan sinar-X (radiografi). Teknologi ini
+                    segera merevolusi diagnosis TBC karena dokter dapat melihat gambaran bercak
+                    atau rongga (kavitas) di dalam paru-paru pasien secara langsung tanpa pembedahan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-left" data-side="left">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">1921</span>
+                  <h3 class="timeline-heading">Vaksin BCG Pertama Kali Digunakan</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Ilmuwan Prancis <strong>Albert Calmette</strong> dan <strong>Camille Guérin</strong>
+                    berhasil mengembangkan vaksin
+                    <button type="button" class="med-term" data-term="bcg">BCG</button>
+                    setelah melemahkan galur bakteri selama 13 tahun. Hingga kini, BCG tetap menjadi
+                    vaksin utama bagi bayi untuk melindungi dari TBC berat seperti meningitis TB.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-right" data-side="right">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">1943</span>
+                  <h3 class="timeline-heading">Penemuan Streptomisin</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Albert Schatz dan Selman Waksman menemukan <strong>Streptomisin</strong> —
+                    antibiotik pertama yang efektif membunuh bakteri TBC. Penemuan ini membuka babak
+                    baru dari sekadar perawatan istirahat di sanatorium menuju terapi obat aktif.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-left" data-side="left">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">1946–1952</span>
+                  <h3 class="timeline-heading">Era Kombinasi Obat (Isoniazid &amp; PAS)</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Ditemukannya <em>Para-Aminosalicylic Acid</em> (PAS) dan <strong>Isoniazid</strong>
+                    memungkinkan terapi kombinasi multi-obat yang mencegah resistensi dan mengubah TBC
+                    menjadi penyakit yang bisa disembuhkan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-right" data-side="right">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">1993</span>
+                  <h3 class="timeline-heading">WHO Menyatakan TBC &ldquo;Global Emergency&rdquo;</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    Akibat melonjaknya kembali kasus TBC yang dipicu pandemi HIV/AIDS dan munculnya
+                    galur kebal obat, WHO menetapkan TBC sebagai <strong>Kedaruratan Kesehatan
+                    Global</strong> dan memperkenalkan strategi pengawasan minum obat DOTS.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-slide-left" data-side="left">
+            <div class="timeline-marker" aria-hidden="true"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <button type="button" class="timeline-trigger" aria-expanded="false">
+                <div class="timeline-head">
+                  <span class="timeline-year">2014–2023+</span>
+                  <h3 class="timeline-heading">Strategi End TB &amp; Program TOSS TBC Indonesia</h3>
+                </div>
+                <span class="accordion-chevron" aria-hidden="true">▾</span>
+              </button>
+              <div class="timeline-body">
+                <div class="timeline-body-inner">
+                  <p>
+                    WHO meluncurkan <strong>End TB Strategy</strong> untuk menekan angka kematian
+                    dan kasus baru secara global hingga 2030–2035. Di Indonesia, Kemenkes
+                    menggerakkan kampanye <strong>TOSS TBC</strong> (Temukan, Obati Sampai Sembuh)
+                    serta memperluas alat diagnosis cepat
+                    <button type="button" class="med-term" data-term="tcm">Tes Cepat Molekuler (TCM)</button>
+                    di puskesmas dan rumah sakit.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 2 · Sejarah Penemuan</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="sejarah" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECTION: PENYEBAB & CARA PENULARAN -->
+    <section class="section" id="penularan" data-module-id="penularan" data-module-title="Penyebab & Penularan" aria-labelledby="penularan-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Mekanisme Infeksi</p>
+          <h2 id="penularan-title" class="section-title">Penyebab &amp; Cara Penularan TBC</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="transmission-infographic reveal-fade" aria-label="Infografis alur penularan TBC melalui udara">
+          <div class="bacterium-intro">
+            <span class="bacterium-emoji" aria-hidden="true">🦠</span>
+            <div>
+              <h3>Penyebab: <em>Mycobacterium tuberculosis</em></h3>
+              <p>
+                Bakteri berbentuk batang kecil yang tahan asam, tumbuh lambat, dan bisa bertahan
+                beberapa jam di ruangan lembap dan gelap — tetapi cepat mati jika terkena sinar
+                matahari langsung (UV) dan sirkulasi udara yang baik.
+              </p>
+            </div>
+          </div>
+
+          <div class="flow-steps">
+            <div class="flow-step">
+              <span class="flow-icon" aria-hidden="true">🗣️</span>
+              <h4>1. Percikan Dahak (Droplet)</h4>
+              <p>Penderita TBC paru aktif yang belum diobati batuk, bersin, atau berbicara keras.</p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-step">
+              <span class="flow-icon" aria-hidden="true">💨</span>
+              <h4>2. Melayang di Udara</h4>
+              <p>
+                Partikel mikroskopis
+                (<button type="button" class="med-term" data-term="droplet"><em>droplet nuclei</em></button>)
+                bertahan di udara ruang tertutup yang minim ventilasi.
+              </p>
+            </div>
+            <div class="flow-arrow" aria-hidden="true">→</div>
+            <div class="flow-step">
+              <span class="flow-icon" aria-hidden="true">🫁</span>
+              <h4>3. Terhirup ke Paru-Paru</h4>
+              <p>Orang di sekitar yang berkontak erat dan lama menghirup bakteri tersebut hingga masuk alveoli paru.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="compare-grid">
+          <article class="compare-card compare-yes reveal-card" style="--card-index: 0;">
+            <h3>✓ Cara Penularan yang Benar</h3>
+            <ul>
+              <li>Menghirup udara yang mengandung percikan dahak penderita TBC paru aktif.</li>
+              <li>Kontak erat dan berulang dalam jangka waktu lama (misalnya tinggal serumah atau bekerja di ruangan tertutup yang sama).</li>
+              <li>Ruangan dengan ventilasi buruk, lembap, dan tidak terkena sinar matahari.</li>
+            </ul>
+          </article>
+
+          <article class="compare-card compare-no reveal-card" style="--card-index: 1;">
+            <h3>✕ TIDAK Menular Melalui</h3>
+            <ul>
+              <li>Berjabat tangan, berpelukan, atau sentuhan kulit biasa.</li>
+              <li>Berbagi piring, gelas, sendok, atau alat makan bersama.</li>
+              <li>Duduk sebentar di samping penderita di ruang terbuka atau kendaraan berventilasi baik.</li>
+              <li>Menggunakan toilet umum, pakaian, atau tempat tidur yang sama.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="subsection-block">
+          <h3 class="subsection-title">Faktor yang Meningkatkan Risiko Tertular &amp; Sakit TBC</h3>
+          <div class="risk-grid">
+            <div class="risk-card reveal-card" style="--card-index: 0;">
+              <span class="card-icon" aria-hidden="true">🏠</span>
+              <h4>Kontak Erat Serumah</h4>
+              <p>Tinggal atau beraktivitas lama bersama penderita TBC paru yang belum mendapat OAT.</p>
+            </div>
+            <div class="risk-card reveal-card" style="--card-index: 1;">
+              <span class="card-icon" aria-hidden="true">🛡️</span>
+              <h4>HIV &amp; Imunosupresi</h4>
+              <p>Daya tahan tubuh lemah (ODHIV, penerima kemoterapi, atau obat imunosupresan) meningkatkan risiko puluhan kali lipat.</p>
+            </div>
+            <div class="risk-card reveal-card" style="--card-index: 2;">
+              <span class="card-icon" aria-hidden="true">🩸</span>
+              <h4>Diabetes Melitus</h4>
+              <p>Gula darah yang tidak terkontrol melemahkan respon imun seluler tubuh melawan bakteri TBC.</p>
+            </div>
+            <div class="risk-card reveal-card" style="--card-index: 3;">
+              <span class="card-icon" aria-hidden="true">🥗</span>
+              <h4>Malnutrisi / Gizi Kurang</h4>
+              <p>Kekurangan gizi menurunkan kemampuan tubuh menahan bakteri TBC agar tetap tidur (laten).</p>
+            </div>
+            <div class="risk-card reveal-card" style="--card-index: 4;">
+              <span class="card-icon" aria-hidden="true">🚭</span>
+              <h4>Merokok &amp; Alkohol</h4>
+              <p>Asap rokok merusak jaringan pelindung saluran napas (silia) sehingga bakteri lebih mudah bersarang.</p>
+            </div>
+            <div class="risk-card reveal-card" style="--card-index: 5;">
+              <span class="card-icon" aria-hidden="true">🏢</span>
+              <h4>Hunian Padat &amp; Tertutup</h4>
+              <p>Asrama, lembaga pemasyarakatan (lapas), atau rumah padat tanpa jendela memudahkan penularan udara.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 3 · Penyebab &amp; Penularan</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="penularan" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4B. SECTION: SIMULASI INTERAKTIF PARU SEHAT VS TBC -->
+    <section class="section section-alt" id="simulasi-paru" data-module-id="simulasi-paru" data-module-title="Simulasi Paru Sehat vs TBC" aria-labelledby="simulasi-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Laboratorium Visual Interaktif</p>
+          <h2 id="simulasi-title" class="section-title">Simulasi Paru Sehat vs Infeksi TBC</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Pilih tahapan di panel kanan untuk melihat perbedaan kondisi paru-paru, pergerakan
+            bakteri, tingkat penularan, serta efek pemulihan saat menjalani pengobatan OAT 6 bulan.
+          </p>
+        </div>
+
+        <div class="sim-sandbox reveal-fade" id="lungSimSandbox" data-stage="healthy">
+          <!-- Zona Kiri: Canvas SVG Interaktif -->
+          <div class="sim-stage-panel">
+            <div class="sim-stage-header">
+              <span class="sim-status-badge status-normal" id="simStatusBadge">
+                ● NORMAL · TIDAK MENULAR
+              </span>
+              <span class="sim-stage-sub" id="simStageSub">Kapasitas Napas: 100%</span>
+            </div>
+
+            <div class="sim-svg-wrap">
+              <svg
+                class="sim-lung-svg"
+                viewBox="0 0 360 300"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                role="img"
+                aria-labelledby="simSvgTitle"
+              >
+                <title id="simSvgTitle">Visualisasi interaktif kondisi paru-paru pada tahapan TBC</title>
+                <circle cx="180" cy="160" r="126" class="sim-aura" />
+
+                <path d="M180 34V118" class="sim-trachea" stroke-width="16" stroke-linecap="round" />
+                <line x1="170" y1="52" x2="190" y2="52" class="sim-trachea-ring" />
+                <line x1="170" y1="68" x2="190" y2="68" class="sim-trachea-ring" />
+                <line x1="170" y1="84" x2="190" y2="84" class="sim-trachea-ring" />
+                <line x1="170" y1="100" x2="190" y2="100" class="sim-trachea-ring" />
+
+                <path
+                  d="M162 104C130 98 92 122 76 160C60 198 58 242 78 258C96 272 138 262 156 240C166 228 166 176 166 132C166 116 165 106 162 104Z"
+                  class="sim-lobe"
+                />
+                <path
+                  d="M198 104C230 98 268 122 284 160C300 198 302 242 282 258C264 272 222 262 204 240C194 228 194 176 194 132C194 116 195 106 198 104Z"
+                  class="sim-lobe"
+                />
+
+                <path
+                  d="M180 116C160 130 136 146 112 174M140 148C130 172 124 198 126 220M130 168C110 178 96 194 90 214"
+                  class="sim-bronchi"
+                />
+                <path
+                  d="M180 116C200 130 224 146 248 174M220 148C230 172 236 198 234 220M230 168C250 178 264 194 270 214"
+                  class="sim-bronchi"
+                />
+
+                <g class="sim-layer-oxygen">
+                  <circle cx="112" cy="174" r="6" class="sim-oxygen-dot" />
+                  <circle cx="126" cy="220" r="5" class="sim-oxygen-dot" />
+                  <circle cx="248" cy="174" r="6" class="sim-oxygen-dot" />
+                  <circle cx="234" cy="220" r="5" class="sim-oxygen-dot" />
+                </g>
+
+                <g class="sim-layer-granuloma">
+                  <circle cx="244" cy="166" r="18" class="sim-granuloma-ring" />
+                  <circle cx="244" cy="166" r="9" class="sim-granuloma-core" />
+                  <rect x="240" y="164" width="8" height="3" rx="1.5" class="sim-dormant-rod" />
+                </g>
+
+                <g class="sim-layer-active">
+                  <ellipse cx="242" cy="170" rx="28" ry="24" class="sim-inflammation" />
+                  <circle cx="246" cy="164" r="12" class="sim-cavity" />
+                  <ellipse cx="116" cy="186" rx="18" ry="15" class="sim-inflammation-soft" />
+
+                  <rect x="234" y="156" width="11" height="4" rx="2" transform="rotate(20 234 156)" class="sim-bacteria-rod" />
+                  <rect x="248" y="168" width="11" height="4" rx="2" transform="rotate(-35 248 168)" class="sim-bacteria-rod" />
+                  <rect x="230" y="176" width="10" height="4" rx="2" transform="rotate(45 230 176)" class="sim-bacteria-rod" />
+                  <rect x="255" y="154" width="10" height="4" rx="2" transform="rotate(-10 255 154)" class="sim-bacteria-rod" />
+                  <rect x="110" y="182" width="10" height="4" rx="2" transform="rotate(15 110 182)" class="sim-bacteria-rod" />
+
+                  <circle cx="168" cy="22" r="4" class="sim-droplet d1" />
+                  <circle cx="184" cy="14" r="5" class="sim-droplet d2" />
+                  <circle cx="196" cy="24" r="3.5" class="sim-droplet d3" />
+                </g>
+
+                <g class="sim-layer-treatment">
+                  <circle cx="242" cy="170" r="30" class="sim-oat-aura" />
+                  <circle cx="234" cy="158" r="5" class="sim-oat-pill" />
+                  <circle cx="252" cy="176" r="5" class="sim-oat-pill" />
+                  <circle cx="116" cy="186" r="4.5" class="sim-oat-pill" />
+                </g>
+              </svg>
+            </div>
+
+            <div class="sim-legend">
+              <span><i class="leg-dot leg-oxygen"></i> Pertukaran Oksigen</span>
+              <span><i class="leg-dot leg-granuloma"></i> Granuloma (Laten)</span>
+              <span><i class="leg-dot leg-bacteria"></i> Bakteri Aktif</span>
+              <span><i class="leg-dot leg-oat"></i> Aksi Obat OAT</span>
+            </div>
+          </div>
+
+          <!-- Zona Kanan: Panel Kontrol & Penjelasan Klinis -->
+          <div class="sim-control-panel">
+            <div class="sim-stage-buttons" role="tablist" aria-label="Pilih kondisi paru-paru">
+              <button type="button" class="sim-tab-btn is-active" data-sim-stage="healthy" role="tab" aria-selected="true">
+                1. Paru Sehat
+              </button>
+              <button type="button" class="sim-tab-btn" data-sim-stage="latent" role="tab" aria-selected="false">
+                2. TBC Laten
+              </button>
+              <button type="button" class="sim-tab-btn" data-sim-stage="active" role="tab" aria-selected="false">
+                3. TBC Aktif
+              </button>
+              <button type="button" class="sim-tab-btn" data-sim-stage="treatment" role="tab" aria-selected="false">
+                4. Terapi OAT
+              </button>
+            </div>
+
+            <div class="sim-month-control" id="simMonthControl" hidden>
+              <div class="sim-month-header">
+                <label for="simMonthSlider">Progres Pengobatan OAT:</label>
+                <strong id="simMonthValue">Bulan ke-1 (Fase Intensif)</strong>
+              </div>
+              <input
+                type="range"
+                id="simMonthSlider"
+                min="1"
+                max="6"
+                step="1"
+                value="1"
+                aria-label="Geser bulan pengobatan OAT dari bulan ke-1 hingga bulan ke-6"
+              />
+              <div class="sim-month-ticks" aria-hidden="true">
+                <span>Bln 1</span>
+                <span>Bln 2</span>
+                <span>Bln 3</span>
+                <span>Bln 4</span>
+                <span>Bln 5</span>
+                <span>Bln 6</span>
+              </div>
+            </div>
+
+            <div class="sim-clinical-card">
+              <h3 id="simTitle">Paru-Paru Sehat</h3>
+              <p id="simDescription">
+                Saluran napas dan kantung udara (alveoli) bersih tanpa peradangan maupun bakteri
+                TBC. Oksigen mengalir lancar ke seluruh aliran darah.
+              </p>
+
+              <div class="sim-metrics-grid">
+                <div class="sim-metric">
+                  <span class="sim-metric-label">Aktivitas Bakteri</span>
+                  <strong id="simMetricBacteria">Tidak Ada (0%)</strong>
+                </div>
+                <div class="sim-metric">
+                  <span class="sim-metric-label">Risiko Penularan</span>
+                  <strong id="simMetricContagion">Tidak Menular</strong>
+                </div>
+                <div class="sim-metric">
+                  <span class="sim-metric-label">Gejala Khas</span>
+                  <strong id="simMetricSymptoms">Tidak ada keluhan</strong>
+                </div>
+                <div class="sim-metric">
+                  <span class="sim-metric-label">Langkah Tepat</span>
+                  <strong id="simMetricAction">Jaga ventilasi &amp; gizi</strong>
+                </div>
+              </div>
+            </div>
+
+            <p class="sim-note">
+              Catatan: Pada tahap TBC Laten, sistem imun membentuk dinding sel pelindung bernama
+              <button type="button" class="med-term" data-term="granuloma">granuloma</button>
+              untuk mengurung bakteri agar tetap tertidur dan tidak menular.
+            </p>
+          </div>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 4 · Simulasi Paru TBC</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="simulasi-paru" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SECTION: GEJALA TBC -->
+    <section class="section" id="gejala" data-module-id="gejala" data-module-title="Gejala TBC" aria-labelledby="gejala-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Tanda &amp; Keluhan</p>
+          <h2 id="gejala-title" class="section-title">Gejala TBC yang Perlu Diwaspadai</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Gejala TBC sering berkembang perlahan selama berminggu-minggu sehingga kerap
+            disangka batuk biasa atau masuk angin.
+          </p>
+        </div>
+
+        <h3 class="subsection-title">Gejala Utama TBC Paru pada Orang Dewasa</h3>
+        <div class="symptom-grid">
+          <article class="symptom-card reveal-card" style="--card-index: 0;">
+            <span class="symptom-icon" aria-hidden="true">😮‍💨</span>
+            <h4>Batuk Berdahak &gt; 2 Minggu</h4>
+            <p>Gejala paling khas. Batuk tak kunjung sembuh lebih dari 14 hari meski sudah minum obat batuk biasa.</p>
+          </article>
+          <article class="symptom-card reveal-card" style="--card-index: 1;">
+            <span class="symptom-icon" aria-hidden="true">🩸</span>
+            <h4>Dahak Bercampur Darah</h4>
+            <p>Pada sebagian kasus, batuk disertai bercak darah atau batuk berdarah akibat iritasi jaringan paru.</p>
+          </article>
+          <article class="symptom-card reveal-card" style="--card-index: 2;">
+            <span class="symptom-icon" aria-hidden="true">🌡️</span>
+            <h4>Demam Meriang</h4>
+            <p>Demam tidak terlalu tinggi namun berlangsung lama, sering terasa menjelang sore atau malam hari.</p>
+          </article>
+          <article class="symptom-card reveal-card" style="--card-index: 3;">
+            <span class="symptom-icon" aria-hidden="true">💦</span>
+            <h4>Keringat Malam</h4>
+            <p>Berkeringat banyak di malam hari hingga membasahi pakaian meski cuaca sejuk dan tidak beraktivitas.</p>
+          </article>
+          <article class="symptom-card reveal-card" style="--card-index: 4;">
+            <span class="symptom-icon" aria-hidden="true">⚖️</span>
+            <h4>Berat Badan Turun</h4>
+            <p>Penurunan berat badan signifikan tanpa program diet, disertai nafsu makan yang menurun drastis.</p>
+          </article>
+          <article class="symptom-card reveal-card" style="--card-index: 5;">
+            <span class="symptom-icon" aria-hidden="true">🔋</span>
+            <h4>Lemah, Lesu &amp; Nyeri Dada</h4>
+            <p>Tubuh mudah lelah, tidak bertenaga, kadang disertai sesak napas atau nyeri dada saat menarik napas.</p>
+          </article>
+        </div>
+
+        <div class="two-col-detail">
+          <article class="detail-box reveal-fade">
+            <h3>🩺 Gejala TBC Ekstraparu (Di Luar Paru)</h3>
+            <p>Gejala bergantung pada organ yang terinfeksi bakteri TBC:</p>
+            <ul class="clean-list">
+              <li><strong>Kelenjar Getah Bening:</strong> Benjolan tidak nyeri yang membesar di leher, ketiak, atau lipat paha.</li>
+              <li><strong>Tulang &amp; Sendi:</strong> Nyeri punggung menahun, bengkak sendi, atau kelainan bentuk tulang belakang.</li>
+              <li><strong>Selaput Otak (Meningitis TB):</strong> Sakit kepala hebat terus-menerus, kaku kuduk, muntah, hingga penurunan kesadaran.</li>
+              <li><strong>Usus &amp; Perut:</strong> Nyeri perut kronis, diare berkepanjangan, atau perut membesar berisi cairan.</li>
+              <li><strong>Kulit:</strong> Luka borok atau nodul kulit kronis yang sulit sembuh.</li>
+            </ul>
+          </article>
+
+          <aside class="detail-box child-tb-box reveal-fade" aria-label="Gejala TBC pada Anak">
+            <h3>👶 Box Khusus: Gejala TBC pada Anak</h3>
+            <p>
+              Berbeda dengan orang dewasa, <strong>anak-anak tidak selalu mengalami batuk lama</strong>.
+              Waspadai tanda berikut terutama jika ada riwayat kontak dengan pasien TBC dewasa:
+            </p>
+            <ul class="clean-list">
+              <li>Berat badan turun atau <strong>tidak naik dalam 2 bulan berturut-turut</strong> (gagal tumbuh).</li>
+              <li>Demam lama (&ge; 2 minggu) atau demam berulang tanpa sebab jelas.</li>
+              <li>Anak tampak lesu, lemah, dan tidak seaktif biasanya (<em>malaise</em>).</li>
+              <li>Nafsu makan menurun drastis.</li>
+              <li>Batuk lama &ge; 2 minggu yang tidak membaik dengan pengobatan standar.</li>
+              <li>Pembesaran kelenjar getah bening di leher (lebih dari 1 cm, tidak nyeri).</li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 5 · Gejala TBC</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="gejala" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SECTION: DIAGNOSIS -->
+    <section class="section section-alt" id="diagnosis" data-module-id="diagnosis" data-module-title="Diagnosis Medis" aria-labelledby="diagnosis-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Pemeriksaan Medis</p>
+          <h2 id="diagnosis-title" class="section-title">Bagaimana TBC Didiagnosis?</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Diagnosis TBC tidak cukup hanya dari gejala. Tenaga medis memastikan keberadaan bakteri
+            melalui beberapa metode pemeriksaan berikut:
+          </p>
+        </div>
+
+        <div class="diagnosis-grid">
+          <article class="info-card reveal-card" style="--card-index: 0;">
+            <span class="card-icon" aria-hidden="true">🔬</span>
+            <h3>Pemeriksaan Dahak (TCM &amp; Mikroskopis)</h3>
+            <p>
+              <button type="button" class="med-term" data-term="tcm"><strong>Tes Cepat Molekuler (TCM / GeneXpert)</strong></button>
+              adalah pemeriksaan utama di Indonesia yang mendeteksi DNA bakteri TBC sekaligus
+              mengetahui apakah bakteri kebal terhadap Rifampisin dalam ±2 jam. Mikroskopis
+              <button type="button" class="med-term" data-term="bta">BTA</button>
+              juga dipakai untuk memantau kemajuan pengobatan.
+            </p>
+          </article>
+
+          <article class="info-card reveal-card" style="--card-index: 1;">
+            <span class="card-icon" aria-hidden="true">💉</span>
+            <h3>Tes Mantoux / Tuberkulin (TST)</h3>
+            <p>
+              Penyuntikan sejumlah kecil cairan tuberkulin di bawah kulit lengan bawah
+              (<button type="button" class="med-term" data-term="mantoux">Tes Mantoux</button>).
+              Setelah 48–72 jam, dokter mengukur benjolan (indurasi) yang muncul. Tes ini sangat
+              membantu mendeteksi infeksi laten serta mendukung diagnosis TBC pada anak.
+            </p>
+          </article>
+
+          <article class="info-card reveal-card" style="--card-index: 2;">
+            <span class="card-icon" aria-hidden="true">🩻</span>
+            <h3>Foto Rontgen Dada (Thorax)</h3>
+            <p>
+              Pencitraan sinar-X pada dada untuk melihat kelainan jaringan paru, seperti bercak
+              putih (infiltrat), rongga (kavitas), atau cairan di selaput paru (efusi pleura).
+              Digunakan sebagai skrining awal dan penunjang diagnosis klinis.
+            </p>
+          </article>
+
+          <article class="info-card reveal-card" style="--card-index: 3;">
+            <span class="card-icon" aria-hidden="true">🧫</span>
+            <h3>Kultur Bakteri &amp; Uji Kepekaan</h3>
+            <p>
+              Sampel dahak atau jaringan dibiakkan di media khusus laboratorium selama beberapa
+              minggu. Merupakan standar baku emas (<em>gold standard</em>) untuk memastikan TBC
+              dan menguji kepekaan bakteri terhadap obat pada kasus TBC Resistan Obat.
+            </p>
+          </article>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 6 · Diagnosis Medis</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="diagnosis" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SECTION: PENGOBATAN & KALKULATOR JADWAL 6 BULAN -->
+    <section class="section" id="pengobatan" data-module-id="pengobatan" data-module-title="Pengobatan & Jadwal OAT" aria-labelledby="pengobatan-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Terapi Tuntas</p>
+          <h2 id="pengobatan-title" class="section-title">Pengobatan TBC: Bisa Sembuh Total</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="treatment-phases reveal-fade">
+          <div class="phase-card">
+            <span class="phase-step">Fase 1 · Bulan 1–2</span>
+            <h3>Tahap Intensif (2 Bulan)</h3>
+            <p>
+              Pasien minum kombinasi 4 obat (<strong>HRZE</strong>) setiap hari. Tujuannya
+              membunuh bakteri TBC yang aktif berkembang biak dengan cepat sehingga daya tular
+              menurun drastis dalam 2–4 minggu pertama.
+            </p>
+          </div>
+          <div class="phase-divider" aria-hidden="true">→</div>
+          <div class="phase-card">
+            <span class="phase-step">Fase 2 · Bulan 3–6</span>
+            <h3>Tahap Lanjutan (4 Bulan)</h3>
+            <p>
+              Pasien melanjutkan 2 obat (<strong>HR</strong>) untuk membasmi sisa bakteri yang
+              bersembunyi (dorman) di jaringan tubuh agar TBC benar-benar tuntas dan tidak kambuh
+              di kemudian hari.
+            </p>
+          </div>
+        </div>
+
+        <!-- KALKULATOR ESTIMASI JADWAL MINUM OBAT 6 BULAN + CETAK KARTU -->
+        <div class="oat-calculator-card reveal-fade" id="kalkulator-oat">
+          <div class="oat-calc-header">
+            <div>
+              <p class="section-kicker" style="margin-bottom: 0.2rem;">Alat Perencanaan Pasien &amp; PMO</p>
+              <h3>📅 Kalkulator Estimasi Jadwal Minum Obat 6 Bulan</h3>
+              <p class="oat-calc-desc">
+                Pilih tanggal mulai minum obat untuk melihat estimasi tanggal kontrol dahak dan
+                target selesai pengobatan. Bisa disalin atau dicetak menjadi kartu kontrol rumah.
+              </p>
+            </div>
+          </div>
+
+          <div class="oat-calc-inputs">
+            <div class="oat-field">
+              <label for="oatStartDate">Tanggal Mulai Minum Obat</label>
+              <input type="date" id="oatStartDate" />
+            </div>
+
+            <div class="oat-field">
+              <label for="oatRegimenSelect">Paket Pengobatan</label>
+              <select id="oatRegimenSelect">
+                <option value="standard6">Standar Dewasa Sensitif Obat (6 Bulan · 2HRZE + 4HR)</option>
+                <option value="child6">TBC Anak / Ekstraparu Standar (6 Bulan · 2HRZ + 4HR)</option>
+                <option value="tpt3">Terapi Pencegahan TBC / TPT (3 Bulan · 3HP)</option>
+              </select>
+            </div>
+
+            <div class="oat-field oat-field-action">
+              <button type="button" class="btn btn-outline" id="copyOatScheduleBtn">
+                📋 Salin Jadwal
+              </button>
+              <button type="button" class="btn btn-primary" id="printOatScheduleBtn">
+                🖨️ Cetak / PDF
+              </button>
+              <span class="copy-feedback" id="oatCopyFeedback" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="oat-timeline-bar" aria-hidden="true">
+            <div class="oat-bar-phase1" id="oatBarPhase1">Fase Intensif</div>
+            <div class="oat-bar-phase2" id="oatBarPhase2">Fase Lanjutan</div>
+          </div>
+
+          <div class="oat-milestones-grid" id="oatMilestonesGrid" aria-live="polite"></div>
+
+          <p class="oat-calc-note">
+            Catatan medis: Estimasi dihitung berdasarkan siklus paket harian 28 hari per bulan
+            program OAT nasional (total 168 hari untuk regimen 6 bulan). Jadwal kunjungan kontrol
+            resmi tetap mengikuti kartu berobat puskesmas/dokter Anda.
+          </p>
+        </div>
+
+        <div class="subsection-block">
+          <h3 class="subsection-title">💊 Obat Anti Tuberkulosis (OAT) Lini Pertama</h3>
+          <div class="oat-grid">
+            <div class="oat-card reveal-card" style="--card-index: 0;">
+              <span class="oat-code">H</span>
+              <h4>Isoniazid</h4>
+              <p>Membunuh bakteri TBC yang sedang aktif membelah dengan menghambat pembentukan dinding selnya.</p>
+            </div>
+            <div class="oat-card reveal-card" style="--card-index: 1;">
+              <span class="oat-code">R</span>
+              <h4>Rifampisin</h4>
+              <p>Antibiotik kunci yang membasmi bakteri aktif maupun setengah tidur di dalam sel tubuh.</p>
+            </div>
+            <div class="oat-card reveal-card" style="--card-index: 2;">
+              <span class="oat-code">Z</span>
+              <h4>Pirazinamid</h4>
+              <p>Bekerja efektif pada lingkungan asam di dalam sel imun (makrofag) pada 2 bulan awal.</p>
+            </div>
+            <div class="oat-card reveal-card" style="--card-index: 3;">
+              <span class="oat-code">E</span>
+              <h4>Etambutol</h4>
+              <p>Mencegah munculnya resistensi bakteri terhadap obat-obat lain selama tahap intensif.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="two-col-detail">
+          <article class="detail-box warning-box reveal-fade">
+            <h3>⚠️ Penting: JANGAN Putus Obat!</h3>
+            <p>
+              Walau batuk dan demam biasanya sudah hilang dalam 1 bulan pengobatan, bakteri TBC
+              belum sepenuhnya mati. Menghentikan obat sebelum 6 bulan dapat menyebabkan:
+            </p>
+            <ul class="clean-list">
+              <li><strong>TBC Kambuh</strong> dengan kondisi paru yang lebih berat.</li>
+              <li>
+                <button type="button" class="med-term" data-term="mdr"><strong>MDR-TB</strong></button>:
+                Bakteri menjadi kebal terhadap Isoniazid dan Rifampisin.
+              </li>
+              <li>
+                <button type="button" class="med-term" data-term="xdr"><strong>XDR-TB</strong></button>:
+                Kebal terhadap lebih banyak obat lini kedua, membutuhkan pengobatan lebih lama
+                dengan efek samping lebih berat.
+              </li>
+            </ul>
+          </article>
+
+          <article class="detail-box toss-box reveal-fade">
+            <h3>🏥 Gerakan TOSS TBC Indonesia</h3>
+            <p>
+              <strong>TOSS TBC</strong> adalah pendekatan nasional untuk memutus mata rantai
+              penularan Tuberkulosis:
+            </p>
+            <ul class="clean-list">
+              <li><strong>T — Temukan:</strong> Segera periksa dahak bila mengalami gejala atau berkontak erat dengan pasien TBC.</li>
+              <li>
+                <strong>O — Obati:</strong> Mulai pengobatan OAT gratis segera setelah terdiagnosis, didampingi
+                <button type="button" class="med-term" data-term="pmo"><strong>Pengawas Menelan Obat (PMO)</strong></button>.
+              </li>
+              <li><strong>S — Sampai Sembuh:</strong> Minum obat secara rutin hingga tuntas dan dinyatakan sembuh oleh dokter.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="two-col-detail" style="margin-top: 1.5rem;">
+          <article class="detail-box reveal-fade">
+            <h3>📋 Efek Samping OAT &amp; Cara Mengatasinya</h3>
+            <ul class="clean-list">
+              <li><strong>Urine berwarna kemerahan:</strong> Normal akibat Rifampisin, tidak berbahaya — tetap lanjutkan obat.</li>
+              <li><strong>Mual ringan / kurang nafsu makan:</strong> Konsumsi OAT malam hari sebelum tidur atau konsultasikan ke dokter.</li>
+              <li><strong>Kesemutan di tangan/kaki:</strong> Biasanya dibantu dengan vitamin B6 (Piridoksin) dari dokter.</li>
+              <li><strong>Kulit/mata kuning, gatal hebat, atau gangguan penglihatan:</strong> Segera lapor ke dokter/puskesmas untuk evaluasi dosis — jangan berhenti diam-diam.</li>
+            </ul>
+          </article>
+
+          <article class="detail-box reveal-fade">
+            <h3>🌱 TBC pada Anak &amp; TBC Laten (TPT)</h3>
+            <ul class="clean-list">
+              <li><strong>TBC pada Anak:</strong> Menggunakan OAT dosis anak (tablet dispersibel yang mudah larut air dan ramah rasa) selama 4–6 bulan sesuai derajat penyakit.</li>
+              <li>
+                <strong>TBC Laten:</strong> Seseorang terinfeksi bakteri tidur tanpa gejala dan
+                <em>tidak menularkan</em>. Diberikan
+                <button type="button" class="med-term" data-term="tpt"><strong>Terapi Pencegahan Tuberkulosis (TPT)</strong></button>
+                untuk mencegahnya berkembang menjadi TBC aktif, terutama pada balita kontak serumah dan ODHIV.
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 7 · Pengobatan &amp; Jadwal OAT</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="pengobatan" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SECTION: PENCEGAHAN -->
+    <section class="section section-alt" id="pencegahan" data-module-id="pencegahan" data-module-title="Cara Pencegahan" aria-labelledby="pencegahan-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Langkah Proteksi</p>
+          <h2 id="pencegahan-title" class="section-title">Cara Efektif Mencegah TBC</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="prevention-grid">
+          <article class="info-card reveal-card" style="--card-index: 0;">
+            <span class="card-icon" aria-hidden="true">💉</span>
+            <h3>Vaksinasi BCG untuk Bayi</h3>
+            <p>
+              Imunisasi BCG wajib diberikan satu kali pada bayi usia 0–1 bulan untuk memberikan
+              perlindungan kuat dari TBC berat seperti meningitis TB dan TBC milier.
+            </p>
+          </article>
+
+          <article class="info-card reveal-card" style="--card-index: 1;">
+            <span class="card-icon" aria-hidden="true">😷</span>
+            <h3>Etika Batuk &amp; Gunakan Masker</h3>
+            <p>
+              Tutup mulut dan hidung dengan tisu atau siku bagian dalam saat batuk/bersin, buang
+              tisu ke tempat sampah tertutup, cuci tangan, dan gunakan masker bila sedang batuk.
+            </p>
+          </article>
+
+          <article class="info-card reveal-card" style="--card-index: 2;">
+            <span class="card-icon" aria-hidden="true">☀️</span>
+            <h3>Ventilasi &amp; Sinar Matahari</h3>
+            <p>
+              Buka jendela rumah setiap pagi agar sirkulasi udara lancar dan sinar matahari masuk.
+              Sinar ultraviolet (UV) alami dapat membunuh bakteri TBC di udara dengan cepat.
+            </p>
+          </article>
+
+          <article class="info-card reveal-card" style="--card-index: 3;">
+            <span class="card-icon" aria-hidden="true">🥦</span>
+            <h3>Jaga Imunitas &amp; Berhenti Merokok</h3>
+            <p>
+              Konsumsi makanan bergizi seimbang tinggi protein, istirahat cukup, olahraga teratur,
+              kelola diabetes dengan baik, dan hindari rokok serta alkohol.
+            </p>
+          </article>
+
+          <article class="info-card reveal-card" style="--card-index: 4;">
+            <span class="card-icon" aria-hidden="true">🔎</span>
+            <h3>Skrining Kontak Erat</h3>
+            <p>
+              Jika ada anggota keluarga terdiagnosis TBC, seluruh penghuni serumah dianjurkan
+              menjalani skrining di puskesmas dan mendapatkan Terapi Pencegahan (TPT) bila perlu.
+            </p>
+          </article>
+        </div>
+
+        <div class="module-progress-bar">
+          <span class="module-progress-label">Modul 8 · Cara Pencegahan</span>
+          <button type="button" class="module-toggle-btn" data-module-toggle="pencegahan" aria-pressed="false">
+            Tandai Sudah Dipelajari
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. SECTION: CEK RISIKO GEJALA & MINI KUIS PEMAHAMAN TBC -->
+    <section class="section" id="cek-risiko" aria-labelledby="quiz-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Skrining &amp; Evaluasi Belajar</p>
+          <h2 id="quiz-title" class="section-title">Cek Risiko Gejala &amp; Uji Pemahaman TBC</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Pilih mode di bawah ini: lakukan skrining gejala mandiri atau uji pemahaman Anda
+            mengenai materi TBC melalui 5 soal kuis interaktif.
+          </p>
+        </div>
+
+        <div class="quiz-mode-switcher reveal-fade" role="tablist" aria-label="Pilih mode kuis">
+          <button
+            type="button"
+            class="quiz-mode-btn is-active"
+            id="modeRiskBtn"
+            data-quiz-mode="risk"
+            role="tab"
+            aria-selected="true"
+            aria-controls="riskQuizPanel"
+          >
+            🩺 Skrining Risiko Gejala (7 Soal)
+          </button>
+          <button
+            type="button"
+            class="quiz-mode-btn"
+            id="modeKnowledgeBtn"
+            data-quiz-mode="knowledge"
+            role="tab"
+            aria-selected="false"
+            aria-controls="knowledgeQuizPanel"
+          >
+            🎓 Uji Pemahaman Materi (5 Soal)
+          </button>
+        </div>
+
+        <!-- Panel 1: Kalkulator Cek Risiko Gejala -->
+        <div class="quiz-container reveal-fade" id="riskQuizPanel" role="tabpanel" aria-labelledby="modeRiskBtn">
+          <div class="quiz-progress-header">
+            <span class="quiz-step-label" id="quizStepLabel">Pertanyaan 1 dari 7</span>
+            <span class="quiz-percent-label" id="quizPercentLabel">14%</span>
+          </div>
+          <div class="quiz-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="14" id="quizProgressAria">
+            <div class="quiz-progress-fill" id="quizProgressFill" style="width: 14%;"></div>
+          </div>
+
+          <div class="quiz-stage" id="quizStage" aria-live="polite"></div>
+
+          <div class="quiz-controls" id="quizControls">
+            <button type="button" class="btn btn-outline" id="quizPrevBtn" disabled>
+              ← Sebelumnya
+            </button>
+            <button type="button" class="btn btn-primary ripple-btn" id="quizNextBtn" disabled>
+              Selanjutnya →
+            </button>
+          </div>
+
+          <div class="quiz-result" id="quizResult" hidden aria-live="polite"></div>
+
+          <p class="quiz-disclaimer">
+            ⚠️ <strong>Disclaimer Medis:</strong> Kalkulator ini bukan diagnosis medis dan tidak
+            menggantikan pemeriksaan dokter. Jika Anda mengalami batuk lama atau keluhan
+            mengganggu, segera konsultasikan ke dokter atau puskesmas terdekat.
+          </p>
+        </div>
+
+        <!-- Panel 2: Mini Kuis Pengetahuan (5 Soal Pilihan Ganda) -->
+        <div class="quiz-container" id="knowledgeQuizPanel" role="tabpanel" aria-labelledby="modeKnowledgeBtn" hidden>
+          <div class="quiz-progress-header">
+            <span class="quiz-step-label" id="kqStepLabel">Soal 1 dari 5</span>
+            <span class="quiz-percent-label" id="kqScoreLabel">Skor: 0</span>
+          </div>
+          <div class="quiz-progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" id="kqProgressAria">
+            <div class="quiz-progress-fill" id="kqProgressFill" style="width: 20%;"></div>
+          </div>
+
+          <div class="quiz-stage" id="kqStage" aria-live="polite"></div>
+          <div class="kq-feedback" id="kqFeedback" hidden aria-live="polite"></div>
+
+          <div class="quiz-controls" id="kqControls">
+            <span class="kq-hint-text">Pilih satu jawaban untuk melihat pembahasan.</span>
+            <button type="button" class="btn btn-primary ripple-btn" id="kqNextBtn" disabled>
+              Soal Berikutnya →
+            </button>
+          </div>
+
+          <div class="quiz-result" id="kqResult" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. SECTION: MITOS VS FAKTA (3D CARD FLIP) -->
+    <section class="section section-alt" id="mitos-fakta" aria-labelledby="mitos-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Luruskan Stigma</p>
+          <h2 id="mitos-title" class="section-title">Mitos vs Fakta Seputar TBC</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Klik kartu di bawah untuk membaliknya dan melihat fakta medis yang sebenarnya.
+          </p>
+        </div>
+
+        <div class="flip-grid">
+          <div class="flip-card reveal-card" style="--card-index: 0;" tabindex="0" role="button" aria-pressed="false" aria-label="Mitos 1: TBC adalah penyakit keturunan. Klik untuk melihat fakta.">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-label flip-label-myth">MITOS #1</span>
+                <h3>&ldquo;TBC adalah penyakit keturunan atau akibat guna-guna.&rdquo;</h3>
+                <span class="flip-hint">Klik untuk lihat fakta ↻</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-label flip-label-fact">FAKTA MEDIS</span>
+                <p>
+                  <strong>Salah.</strong> TBC murni disebabkan oleh infeksi bakteri
+                  <em>Mycobacterium tuberculosis</em> yang menular lewat udara. Penyakit ini bisa
+                  terjadi dalam satu keluarga karena tinggal bersama di ruangan yang sama, bukan
+                  diwariskan secara genetik.
+                </p>
+                <span class="flip-hint">Klik untuk kembali ↺</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal-card" style="--card-index: 1;" tabindex="0" role="button" aria-pressed="false" aria-label="Mitos 2: TBC menular lewat jabat tangan dan alat makan. Klik untuk melihat fakta.">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-label flip-label-myth">MITOS #2</span>
+                <h3>&ldquo;TBC menular lewat jabat tangan atau berbagi piring dan sendok.&rdquo;</h3>
+                <span class="flip-hint">Klik untuk lihat fakta ↻</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-label flip-label-fact">FAKTA MEDIS</span>
+                <p>
+                  <strong>Salah.</strong> TBC hanya menular melalui udara (percikan dahak saat
+                  batuk/bersin). Anda tidak akan tertular hanya karena bersalaman, berpelukan, atau
+                  menggunakan peralatan makan yang dicuci bersih.
+                </p>
+                <span class="flip-hint">Klik untuk kembali ↺</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal-card" style="--card-index: 2;" tabindex="0" role="button" aria-pressed="false" aria-label="Mitos 3: Jika batuk hilang, obat boleh dihentikan. Klik untuk melihat fakta.">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-label flip-label-myth">MITOS #3</span>
+                <h3>&ldquo;Kalau batuk sudah sembuh setelah sebulan, obat TBC boleh dihentikan.&rdquo;</h3>
+                <span class="flip-hint">Klik untuk lihat fakta ↻</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-label flip-label-fact">FAKTA MEDIS</span>
+                <p>
+                  <strong>Berbahaya!</strong> Gejala memang cepat membaik, tetapi bakteri masih
+                  tersisa di paru. Putus obat memicu TBC kebal obat (MDR-TB) yang jauh lebih sulit
+                  dan lama diobati. Obat wajib tuntas 6 bulan.
+                </p>
+                <span class="flip-hint">Klik untuk kembali ↺</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal-card" style="--card-index: 3;" tabindex="0" role="button" aria-pressed="false" aria-label="Mitos 4: Pengobatan TBC mahal dan tidak bisa sembuh. Klik untuk melihat fakta.">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-label flip-label-myth">MITOS #4</span>
+                <h3>&ldquo;Pengobatan TBC sangat mahal dan penyakitnya tidak bisa sembuh.&rdquo;</h3>
+                <span class="flip-hint">Klik untuk lihat fakta ↻</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-label flip-label-fact">FAKTA MEDIS</span>
+                <p>
+                  <strong>Salah.</strong> TBC dapat sembuh total dengan angka kesembuhan di atas
+                  85% bila patuh berobat. Pemerintah Indonesia menyediakan pemeriksaan dan obat OAT
+                  <strong>100% gratis</strong> di puskesmas dan faskes pemerintah.
+                </p>
+                <span class="flip-hint">Klik untuk kembali ↺</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal-card" style="--card-index: 4;" tabindex="0" role="button" aria-pressed="false" aria-label="Mitos 5: TBC hanya menyerang paru-paru dan orang kurus. Klik untuk melihat fakta.">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-label flip-label-myth">MITOS #5</span>
+                <h3>&ldquo;TBC hanya menyerang paru-paru dan hanya menimpa orang yang kurus.&rdquo;</h3>
+                <span class="flip-hint">Klik untuk lihat fakta ↻</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-label flip-label-fact">FAKTA MEDIS</span>
+                <p>
+                  <strong>Salah.</strong> Siapa saja bisa terinfeksi TBC tanpa memandang bentuk
+                  tubuh atau status ekonomi. Selain paru, TBC juga dapat menyerang kelenjar,
+                  tulang, otak, usus, hingga kulit (TBC ekstraparu).
+                </p>
+                <span class="flip-hint">Klik untuk kembali ↺</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card reveal-card" style="--card-index: 5;" tabindex="0" role="button" aria-pressed="false" aria-label="Mitos 6: Penderita TBC harus dikucilkan selama 6 bulan. Klik untuk melihat fakta.">
+            <div class="flip-card-inner">
+              <div class="flip-face flip-front">
+                <span class="flip-label flip-label-myth">MITOS #6</span>
+                <h3>&ldquo;Penderita TBC harus dikucilkan total dari keluarga selama 6 bulan penuh.&rdquo;</h3>
+                <span class="flip-hint">Klik untuk lihat fakta ↻</span>
+              </div>
+              <div class="flip-face flip-back">
+                <span class="flip-label flip-label-fact">FAKTA MEDIS</span>
+                <p>
+                  <strong>Salah.</strong> Setelah rutin minum OAT selama 2–4 minggu, jumlah bakteri
+                  menurun drastis dan daya tularnya sangat rendah. Dengan masker di awal terapi dan
+                  ventilasi baik, pasien tetap butuh dukungan keluarga, bukan pengucilan.
+                </p>
+                <span class="flip-hint">Klik untuk kembali ↺</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10B. SECTION: GLOSARIUM ISTILAH MEDIS TBC -->
+    <section class="section" id="glosarium" aria-labelledby="glosarium-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Kamus Ringkas Kesehatan</p>
+          <h2 id="glosarium-title" class="section-title">Glosarium Istilah Medis TBC</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Cari atau jelajahi arti istilah medis yang sering muncul pada hasil laboratorium maupun
+            kartu pengobatan TBC.
+          </p>
+        </div>
+
+        <div class="glossary-toolbar reveal-fade">
+          <div class="faq-search-wrap" style="margin-bottom: 0;">
+            <span class="faq-search-icon" aria-hidden="true">📖</span>
+            <input
+              type="search"
+              id="glossarySearchInput"
+              class="faq-search-input"
+              placeholder="Cari istilah (mis. TCM, OAT, PMO, BTA, Mantoux, MDR-TB)..."
+              aria-label="Cari istilah dalam glosarium TBC"
+            />
+          </div>
+          <span class="faq-count-status" id="glossaryCountStatus">14 istilah tersedia</span>
+        </div>
+
+        <div class="glossary-grid" id="glossaryGrid"></div>
+      </div>
+    </section>
+
+    <!-- 11. SECTION: DATA & STATISTIK TBC (INDONESIA & DUNIA) -->
+    <section class="section section-alt" id="statistik" aria-labelledby="statistik-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Gambaran Epidemiologi</p>
+          <h2 id="statistik-title" class="section-title">Data &amp; Statistik TBC: Indonesia &amp; Dunia</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+          <p class="section-desc">
+            Memahami skala tantangan TBC membantu kita menyadari pentingnya deteksi dini dan
+            pengobatan tuntas bersama.
+          </p>
+        </div>
+
+        <div class="stats-grid" id="statsGrid">
+          <article class="stat-card reveal-scale" style="--card-index: 0;">
+            <p class="stat-label">Estimasi Kasus Global / Tahun</p>
+            <p class="stat-value">
+              <span class="counter" data-target="10.8" data-decimals="1" data-suffix=" Juta">0</span>
+            </p>
+            <div class="stat-bar-track" aria-hidden="true">
+              <div class="stat-bar-fill" data-width="88"></div>
+            </div>
+            <p class="stat-note">Kasus baru TBC di seluruh dunia (WHO Report 2024)</p>
+          </article>
+
+          <article class="stat-card reveal-scale" style="--card-index: 1;">
+            <p class="stat-label">Estimasi Kasus di Indonesia / Tahun</p>
+            <p class="stat-value">
+              <span class="counter" data-target="1060000" data-decimals="0" data-suffix="">0</span>
+            </p>
+            <div class="stat-bar-track" aria-hidden="true">
+              <div class="stat-bar-fill stat-bar-orange" data-width="76"></div>
+            </div>
+            <p class="stat-note">Sekitar 10% dari total beban kasus TBC dunia (peringkat 2 global)</p>
+          </article>
+
+          <article class="stat-card reveal-scale" style="--card-index: 2;">
+            <p class="stat-label">Insiden TBC Indonesia</p>
+            <p class="stat-value">
+              <span class="counter" data-target="385" data-decimals="0" data-suffix="">0</span>
+            </p>
+            <div class="stat-bar-track" aria-hidden="true">
+              <div class="stat-bar-fill stat-bar-teal" data-width="68"></div>
+            </div>
+            <p class="stat-note">Kasus per 100.000 penduduk per tahun (Kemenkes RI / WHO)</p>
+          </article>
+
+          <article class="stat-card reveal-scale" style="--card-index: 3;">
+            <p class="stat-label">Tingkat Keberhasilan Pengobatan</p>
+            <p class="stat-value">
+              <span class="counter" data-target="88" data-decimals="0" data-suffix="%">0</span>
+            </p>
+            <div class="stat-bar-track" aria-hidden="true">
+              <div class="stat-bar-fill stat-bar-teal" data-width="88"></div>
+            </div>
+            <p class="stat-note">Pasien TBC sensitif obat yang patuh berobat berhasil sembuh total</p>
+          </article>
+        </div>
+
+        <div class="chart-card reveal-fade" id="burdenChartCard">
+          <div class="chart-header">
+            <h3>Proporsi Beban Kasus TBC Global (5 Negara Tertinggi)</h3>
+            <span class="chart-meta">Persentase dari total kasus dunia · WHO Global TB Report 2023/2024</span>
+          </div>
+          <div class="bar-chart">
+            <div class="bar-row">
+              <div class="bar-row-label"><span>India</span><strong>26%</strong></div>
+              <div class="bar-track"><div class="bar-fill" data-width="92"></div></div>
+            </div>
+            <div class="bar-row is-highlight">
+              <div class="bar-row-label"><span>Indonesia (Peringkat 2)</span><strong>10%</strong></div>
+              <div class="bar-track"><div class="bar-fill bar-fill-highlight" data-width="48"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-row-label"><span>Tiongkok</span><strong>6,8%</strong></div>
+              <div class="bar-track"><div class="bar-fill" data-width="34"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-row-label"><span>Filipina</span><strong>6,8%</strong></div>
+              <div class="bar-track"><div class="bar-fill" data-width="34"></div></div>
+            </div>
+            <div class="bar-row">
+              <div class="bar-row-label"><span>Pakistan</span><strong>6,3%</strong></div>
+              <div class="bar-track"><div class="bar-fill" data-width="31"></div></div>
+            </div>
+          </div>
+          <p class="chart-source">
+            Sumber: WHO Global Tuberculosis Report 2023 &amp; 2024; Dashboard TBC Kementerian Kesehatan RI (Target Eliminasi TBC Indonesia 2030).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. SECTION: FAQ DENGAN PENCARIAN & FILTER KATEGORI -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Tanya Jawab</p>
+          <h2 id="faq-title" class="section-title">Pertanyaan yang Sering Diajukan (FAQ)</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="faq-toolbar reveal-fade" aria-label="Pencarian dan filter kategori FAQ">
+          <div class="faq-search-wrap">
+            <span class="faq-search-icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="faqSearchInput"
+              class="faq-search-input"
+              placeholder="Cari pertanyaan atau kata kunci (mis. menular, gratis, hamil, BCG)..."
+              aria-label="Cari pertanyaan dalam FAQ"
+            />
+            <button type="button" id="faqClearSearch" class="faq-clear-btn" hidden aria-label="Hapus kata kunci pencarian">
+              ✕
+            </button>
+          </div>
+
+          <div class="faq-filter-row">
+            <div class="faq-category-tabs" role="tablist" aria-label="Filter kategori FAQ">
+              <button type="button" class="faq-tab-btn is-active" data-faq-category="all" role="tab" aria-selected="true">
+                Semua
+              </button>
+              <button type="button" class="faq-tab-btn" data-faq-category="transmission" role="tab" aria-selected="false">
+                Penularan &amp; Gejala
+              </button>
+              <button type="button" class="faq-tab-btn" data-faq-category="treatment" role="tab" aria-selected="false">
+                Pengobatan &amp; OAT
+              </button>
+              <button type="button" class="faq-tab-btn" data-faq-category="prevention" role="tab" aria-selected="false">
+                Pencegahan &amp; Layanan
+              </button>
+            </div>
+            <span class="faq-count-status" id="faqCountStatus">Menampilkan 8 dari 8 pertanyaan</span>
+          </div>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <article class="faq-item reveal-fade" data-category="transmission">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>1. Apakah TBC menular? Bagaimana cara penularannya?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  Ya, TBC paru aktif menular melalui udara ketika penderita yang belum diobati
+                  batuk, bersin, atau berbicara sehingga mengeluarkan percikan dahak mikroskopis
+                  berisi bakteri. TBC ekstraparu (misalnya TBC kelenjar atau tulang saja tanpa
+                  keterlibatan paru) umumnya <strong>tidak menular</strong> ke orang lain.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal-fade" data-category="treatment">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>2. Apakah TBC bisa sembuh total?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  <strong>Bisa sembuh total.</strong> TBC adalah penyakit infeksi bakteri yang
+                  memiliki obat efektif (OAT). Kuncinya adalah memulai pengobatan segera setelah
+                  terdiagnosis dan meminum obat secara teratur tanpa terputus sampai dinyatakan
+                  sembuh oleh dokter.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal-fade" data-category="treatment">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>3. Berapa lama pengobatan TBC berlangsung?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  Untuk TBC sensitif obat pada umumnya, pengobatan berlangsung selama
+                  <strong>6 bulan</strong> (2 bulan fase intensif + 4 bulan fase lanjutan). Untuk
+                  beberapa kasus TBC ekstraparu berat (seperti meningitis TB atau TBC tulang) atau
+                  TBC Resistan Obat (MDR-TB), durasi dapat berlangsung 9 hingga 18 bulan sesuai
+                  regimen dokter.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal-fade" data-category="treatment">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>4. Apakah TBC bisa kambuh setelah sembuh?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  Risiko kambuh sangat kecil jika pengobatan sebelumnya dilakukan secara tuntas.
+                  Namun, seseorang tetap dapat terinfeksi ulang di masa depan apabila kembali
+                  terpapar bakteri TBC dalam jumlah banyak sementara daya tahan tubuhnya sedang
+                  menurun. Menjaga gizi, ventilasi rumah, dan berhenti merokok membantu mencegahnya.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal-fade" data-category="transmission">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>5. Apakah penderita TBC harus diisolasi total?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  Tidak perlu dikucilkan. Pada 2–4 minggu pertama pengobatan, pasien TBC paru
+                  dianjurkan memakai masker saat berinteraksi, menerapkan etika batuk, serta tidur
+                  di ruangan berventilasi baik dengan sinar matahari cukup. Setelah pengobatan
+                  berjalan rutin dan dahak negatif, pasien dapat beraktivitas normal.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal-fade" data-category="prevention">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>6. Bagaimana cara cek dan berobat TBC secara gratis di Indonesia?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  Anda cukup mendatangi <strong>Puskesmas terdekat</strong> atau Rumah Sakit
+                  Pemerintah (RSUD) dengan membawa KTP/identitas diri. Pemeriksaan dahak (termasuk
+                  TCM) serta obat OAT program pemerintah ditanggung <strong>gratis</strong>, baik
+                  bagi peserta BPJS Kesehatan maupun program penanggulangan TBC nasional.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal-fade" data-category="treatment">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>7. Apakah ibu hamil atau menyusui yang terkena TBC aman minum obat?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  Ya. Obat TBC lini pertama (HRZE) umumnya aman bagi ibu hamil dan menyusui di
+                  bawah pengawasan dokter (Streptomisin dihindari saat hamil). Mengobati TBC jauh
+                  lebih aman daripada membiarkannya tak tertangani. Ibu menyusui tetap dapat
+                  memberikan ASI dengan memakai masker saat awal pengobatan.
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal-fade" data-category="prevention">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>8. Apakah vaksin BCG menjamin 100% tidak akan terkena TBC saat dewasa?</span>
+              <span class="accordion-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>
+                  Vaksin BCG sangat efektif melindungi bayi dan anak-anak dari TBC berat (seperti
+                  meningitis TB dan TBC milier), namun daya perlindungannya terhadap TBC paru pada
+                  orang dewasa berkurang seiring waktu. Oleh karena itu, ventilasi baik, etika
+                  batuk, dan deteksi dini tetap sangat penting hingga dewasa.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="faq-empty-state" id="faqEmptyState" hidden>
+          <p>Tidak ditemukan pertanyaan yang cocok dengan kata kunci atau kategori tersebut.</p>
+          <button type="button" class="btn btn-outline" id="faqResetFilterBtn">
+            Reset Pencarian &amp; Filter
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13. SECTION: TEMPAT LAYANAN, CHECKLIST PERSIAPAN & SUMBER RESMI -->
+    <section class="section section-alt" id="layanan" aria-labelledby="layanan-title">
+      <div class="container">
+        <div class="section-header reveal-heading">
+          <p class="section-kicker">Akses Bantuan &amp; Persiapan</p>
+          <h2 id="layanan-title" class="section-title">Tempat Layanan, Checklist &amp; Sumber Resmi</h2>
+          <div class="heading-underline" aria-hidden="true"></div>
+        </div>
+
+        <div class="service-banner reveal-fade">
+          <div class="service-banner-icon" aria-hidden="true">🏥</div>
+          <div class="service-banner-content">
+            <h3>Pemeriksaan &amp; Pengobatan TBC Gratis di Fasilitas Kesehatan Pemerintah</h3>
+            <p>
+              Jangan tunda memeriksakan diri jika mengalami batuk lebih dari 2 minggu atau memiliki
+              kontak serumah dengan penderita TBC. Layanan diagnosis (TCM/mikroskopis) dan Obat
+              Anti Tuberkulosis (OAT) tersedia gratis di seluruh <strong>Puskesmas</strong>,
+              <strong>RSUD</strong>, serta klinik dan rumah sakit swasta yang bermitra dengan
+              program TBC Kementerian Kesehatan RI.
+            </p>
+          </div>
+        </div>
+
+        <!-- Checklist Persiapan Periksa ke Puskesmas -->
+        <div class="prep-checklist-card reveal-fade" id="checklist-puskesmas">
+          <div class="prep-header">
+            <div>
+              <h3>📝 Checklist Persiapan Periksa ke Puskesmas</h3>
+              <p>Tandai langkah di bawah ini sebelum berangkat agar pemeriksaan berjalan lancar.</p>
+            </div>
+            <div class="prep-header-actions">
+              <span class="prep-status-text" id="prepStatusText">0/6 siap</span>
+              <button type="button" class="btn-text-action" id="resetPrepBtn">Reset</button>
+            </div>
+          </div>
+          <div class="prep-progress-track" aria-hidden="true">
+            <div class="prep-progress-fill" id="prepProgressFill" style="width: 0%;"></div>
+          </div>
+          <ul class="prep-list" id="prepChecklist"></ul>
+        </div>
+
+        <div class="resources-grid">
+          <a
+            href="https://tbc.kemkes.go.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource-card reveal-card"
+            style="--card-index: 0;"
+          >
+            <span class="resource-org">Kementerian Kesehatan RI</span>
+            <h3>Portal TBC Indonesia (TOSS TBC)</h3>
+            <p>Informasi resmi program nasional, data terkini, dan panduan layanan TBC di Indonesia.</p>
+            <span class="resource-link">tbc.kemkes.go.id ↗</span>
+          </a>
+
+          <a
+            href="https://www.who.int/health-topics/tuberculosis"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource-card reveal-card"
+            style="--card-index: 1;"
+          >
+            <span class="resource-org">World Health Organization</span>
+            <h3>WHO — Tuberculosis Health Topic</h3>
+            <p>Laporan Global TB Report tahunan, pedoman klinis internasional, dan lembar fakta global.</p>
+            <span class="resource-link">who.int/health-topics/tuberculosis ↗</span>
+          </a>
+
+          <a
+            href="https://www.stoptb.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource-card reveal-card"
+            style="--card-index: 2;"
+          >
+            <span class="resource-org">Kemitraan Global</span>
+            <h3>Stop TB Partnership</h3>
+            <p>Kolaborasi internasional untuk mempercepat eliminasi TBC di seluruh dunia pada 2030.</p>
+            <span class="resource-link">stoptb.org ↗</span>
+          </a>
+
+          <a
+            href="https://klikpdpi.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="resource-card reveal-card"
+            style="--card-index: 3;"
+          >
+            <span class="resource-org">Organisasi Profesi Medis</span>
+            <h3>Perhimpunan Dokter Paru Indonesia (PDPI)</h3>
+            <p>Pedoman diagnosis, penatalaksanaan TBC, dan edukasi kesehatan paru di Indonesia.</p>
+            <span class="resource-link">klikpdpi.com ↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 14. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-col">
+        <a href="#beranda" class="brand footer-brand">
+          <span class="brand-icon" aria-hidden="true">🫁</span>
+          <span class="brand-name">Kenali TBC</span>
+        </a>
+        <p class="footer-disclaimer">
+          <strong>Disclaimer Medis:</strong> Website ini bersifat edukatif dan informasi umum
+          semata, serta bukan pengganti konsultasi, diagnosis, atau penanganan medis profesional.
+          Segera hubungi dokter atau fasilitas kesehatan terdekat apabila Anda mengalami keluhan
+          kesehatan.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Navigasi Cepat</h4>
+        <ul>
+          <li><a href="#apa-itu">Apa Itu TBC</a></li>
+          <li><a href="#simulasi-paru">Simulasi Paru TBC</a></li>
+          <li><a href="#kalkulator-oat">Jadwal Obat 6 Bulan</a></li>
+          <li><a href="#cek-risiko">Cek Risiko &amp; Kuis</a></li>
+          <li><a href="#glosarium">Glosarium Istilah</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social-col">
+        <h4>Bagikan Edukasi</h4>
+        <p>Bantu hapuskan stigma TBC dengan menyebarkan informasi medis yang benar kepada keluarga &amp; teman.</p>
+        <div class="share-action-row">
+          <button type="button" class="btn btn-outline" id="shareSiteBtn">
+            📤 Bagikan Halaman Ini
+          </button>
+          <span class="copy-feedback" id="shareFeedback" role="status" aria-live="polite"></span>
+        </div>
+        <div class="social-links" aria-label="Tautan navigasi cepat edukasi">
+          <a href="#beranda" aria-label="Beranda Edukasi TBC" title="Website Edukasi">🌐</a>
+          <a href="#layanan" aria-label="Layanan Kesehatan" title="Fasilitas Kesehatan">🏥</a>
+          <a href="#statistik" aria-label="Data Epidemiologi" title="Data &amp; Statistik">📊</a>
+          <a href="#cek-risiko" aria-label="Cek Risiko" title="Skrining Mandiri">🩺</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Kenali TBC: Edukasi Tuberkulosis Indonesia. Referensi: WHO, Kemenkes RI, PDPI.</p>
+      <a href="#beranda" class="footer-top-link">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- Tooltip Popover Dinamis untuk Istilah Medis -->
+  <div class="med-tooltip" id="medTooltip" role="tooltip" hidden>
+    <div class="med-tooltip-head">
+      <strong id="medTooltipTitle">Istilah Medis</strong>
+      <button type="button" class="med-tooltip-close" id="medTooltipClose" aria-label="Tutup penjelasan istilah">✕</button>
+    </div>
+    <p id="medTooltipBody"></p>
+  </div>
+
+  <!-- Tombol Back-to-Top Melayang dengan Lingkaran Progress -->
+  <button
+    type="button"
+    class="back-to-top"
+    id="backToTopBtn"
+    aria-label="Kembali ke atas halaman"
+    title="Kembali ke atas"
+  >
+    <svg class="btt-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="btt-ring-bg" cx="24" cy="24" r="20" />
+      <circle class="btt-ring-progress" id="bttRingProgress" cx="24" cy="24" r="20" />
+    </svg>
+    <span class="btt-arrow" aria-hidden="true">↑</span>
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
