@@ -2,6 +2,9 @@
 
 Website edukasi kesehatan masyarakat mengenai penyakit **Tuberkulosis (TBC)** — dibangun menggunakan **HTML5 semantik, CSS3 murni, dan Vanilla JavaScript** tanpa framework atau library eksternal sehingga ringan, cepat, aksesibel, dan dapat dijalankan langsung secara offline maupun di-host di GitHub Pages.
 
+## Link Pages
+[klik Disini](https://tengkufahreza6-dev.github.io/Kenali_TBC/)
+
 ## Fitur Utama
 
 - **Navigasi Sticky dengan Dropdown Kategori**: Mengelompokkan materi TBC, alat interaktif, statistik, dan layanan agar tetap ringkas di desktop maupun mobile.
